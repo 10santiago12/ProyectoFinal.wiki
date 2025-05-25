@@ -248,16 +248,4 @@
   4. Métricas clave y roadmap a corto plazo.  
   5. Modelo de negocio y monetización prevista.  
 
----
-
-## 15. Entregables & Repositorio GitHub  
-- **Wiki**: documentación completa en carpeta `/wiki` del repositorio.  
-- **Código fuente**:  
-  - `/mobile` → aplicación React Native (Expo).  
-  - `/backend` → Node.js + Express.  
-  - `/docs` → wireframes, prototipos, pitch deck.  
-- **Presentación**: archivo `/docs/ScanAndSave_Pitch.pptx` para la defensa.  
-- **Repositorio público**:  
-  `https://github.com/tuUsuario/ScanAndSave`  
-
-> **Nota**: Reemplaza los enlaces y nombres de usuario por los que correspondan a tu proyecto y personalízalo según los comentarios y solicitudes específicas del profesor.  
+ 
